@@ -1,0 +1,702 @@
+{
+  "type": "FeatureCollection",
+  "generator": "overpass-turbo",
+  "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+  "timestamp": "2026-05-18T09:44:58Z",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/475612620",
+        "name": "Le Valon",
+        "place": "suburb",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.6057494,
+          34.2619159
+        ]
+      },
+      "id": "way/475612620"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/488690067",
+        "name": "Bir Rami - Quest",
+        "place": "neighbourhood",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.601574,
+          34.2569584
+        ]
+      },
+      "id": "way/488690067"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/723807761",
+        "name": "Lotissement Alliance",
+        "place": "neighbourhood",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.6558001,
+          34.2450088
+        ]
+      },
+      "id": "way/723807761"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/723813177",
+        "name": "ERAC",
+        "place": "neighbourhood",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.6445362,
+          34.2632068
+        ]
+      },
+      "id": "way/723813177"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4535619866",
+        "name": "Bab Fès",
+        "name:ar": "باب فاس",
+        "name:es": "Bab Fez",
+        "place": "suburb"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.5621896,
+          34.2693265
+        ]
+      },
+      "id": "node/4535619866"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4535629665",
+        "name": "La Cigogne",
+        "place": "suburb"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.5684942,
+          34.2594252
+        ]
+      },
+      "id": "node/4535629665"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4535632010",
+        "name": "Maghreb Al Arabi",
+        "place": "suburb"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.6112252,
+          34.2538313
+        ]
+      },
+      "id": "node/4535632010"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4535635720",
+        "name": "Bir Rami est",
+        "place": "neighbourhood"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.6016561,
+          34.2461009
+        ]
+      },
+      "id": "node/4535635720"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4535639066",
+        "name": "Assaknia",
+        "place": "suburb"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.5485278,
+          34.2515804
+        ]
+      },
+      "id": "node/4535639066"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4535648452",
+        "name": "Ouled Oujih",
+        "place": "suburb"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.6218953,
+          34.2595543
+        ]
+      },
+      "id": "node/4535648452"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4535719834",
+        "name": "Maamora",
+        "place": "suburb"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.5830166,
+          34.2583411
+        ]
+      },
+      "id": "node/4535719834"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4535723912",
+        "name": "Al Ismailia",
+        "place": "suburb"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.608235,
+          34.2741244
+        ]
+      },
+      "id": "node/4535723912"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4535726906",
+        "name": "Sayad",
+        "place": "suburb"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.6053381,
+          34.2691527
+        ]
+      },
+      "id": "node/4535726906"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4535739095",
+        "name": "Al Houzia",
+        "place": "suburb"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.6149549,
+          34.2696457
+        ]
+      },
+      "id": "node/4535739095"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4545610797",
+        "name": "Fouarat",
+        "place": "suburb",
+        "postal_code": "14060"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.5225199,
+          34.2531394
+        ]
+      },
+      "id": "node/4545610797"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4549812258",
+        "name": "Khabbazate",
+        "place": "suburb"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.5653434,
+          34.2629294
+        ]
+      },
+      "id": "node/4549812258"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4549825193",
+        "name": "La Ville Haute",
+        "place": "suburb"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.5902809,
+          34.2609146
+        ]
+      },
+      "id": "node/4549825193"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4675269813",
+        "name": "El Mellah",
+        "place": "suburb"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.5726682,
+          34.2649142
+        ]
+      },
+      "id": "node/4675269813"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4702355838",
+        "name": "Haddada",
+        "place": "suburb"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.6260358,
+          34.2676705
+        ]
+      },
+      "id": "node/4702355838"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4713663734",
+        "name": "Bir Rami sud",
+        "place": "neighbourhood"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.6100263,
+          34.2329255
+        ]
+      },
+      "id": "node/4713663734"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4830988486",
+        "name": "Bir Rami",
+        "place": "suburb"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.6029709,
+          34.2472614
+        ]
+      },
+      "id": "node/4830988486"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/5083826370",
+        "name": "Mimosa",
+        "place": "neighbourhood"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.5918093,
+          34.2548715
+        ]
+      },
+      "id": "node/5083826370"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6919374773",
+        "name": "Ain Sebaa",
+        "place": "suburb",
+        "postal_code": "14060"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.528318,
+          34.2296268
+        ]
+      },
+      "id": "node/6919374773"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/7696011969",
+        "name": "Golf",
+        "name:es": "Golf",
+        "place": "suburb"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.6368589,
+          34.2679741
+        ]
+      },
+      "id": "node/7696011969"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/10027558789",
+        "name": "Hay Al Bassatine",
+        "place": "quarter",
+        "postal_code": "14010"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.5222871,
+          34.2552714
+        ]
+      },
+      "id": "node/10027558789"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/10027558790",
+        "name": "Hay Maamora",
+        "place": "quarter",
+        "postal_code": "14050"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.5528144,
+          34.2426287
+        ]
+      },
+      "id": "node/10027558790"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/10027558791",
+        "name": "Hay Safaa",
+        "place": "quarter",
+        "postal_code": "14060"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.5464988,
+          34.2443171
+        ]
+      },
+      "id": "node/10027558791"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/10027658832",
+        "name": "Hay Al Amal",
+        "place": "quarter",
+        "postal_code": "14030"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.5549674,
+          34.2517173
+        ]
+      },
+      "id": "node/10027658832"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/10027658833",
+        "name": "Hay Nahda",
+        "place": "quarter",
+        "postal_code": "14030"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.5521319,
+          34.2531661
+        ]
+      },
+      "id": "node/10027658833"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/10027658834",
+        "name": "Hay Al Ouahda",
+        "place": "quarter",
+        "postal_code": "14030"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.5500119,
+          34.2555019
+        ]
+      },
+      "id": "node/10027658834"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/10027658835",
+        "name": "Hay Essalam",
+        "place": "quarter",
+        "postal_code": "14070"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.5548983,
+          34.2566402
+        ]
+      },
+      "id": "node/10027658835"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/10027658836",
+        "name": "Hay Al Inara",
+        "place": "quarter",
+        "postal_code": "14010"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.5576513,
+          34.2585345
+        ]
+      },
+      "id": "node/10027658836"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/10027658837",
+        "name": "Hay Lalla Meryem",
+        "place": "quarter",
+        "postal_code": "14030"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.5473973,
+          34.257291
+        ]
+      },
+      "id": "node/10027658837"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/10027658838",
+        "name": "Hay Rabia",
+        "place": "quarter",
+        "postal_code": "14030"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.5451915,
+          34.2560193
+        ]
+      },
+      "id": "node/10027658838"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/10032595956",
+        "name": "hay El Wafaa",
+        "place": "quarter",
+        "postal_code": "14050"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.5467341,
+          34.2304611
+        ]
+      },
+      "id": "node/10032595956"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/10032595957",
+        "name": "Hay El Amal",
+        "place": "quarter",
+        "postal_code": "14030"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.5371044,
+          34.2428496
+        ]
+      },
+      "id": "node/10032595957"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/10033834768",
+        "name": "Hay Ouled Arfaa",
+        "place": "quarter",
+        "postal_code": "14030"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.5400629,
+          34.2415775
+        ]
+      },
+      "id": "node/10033834768"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11810503234",
+        "name": "Jnane",
+        "place": "suburb"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.61938,
+          34.2243742
+        ]
+      },
+      "id": "node/11810503234"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12873428952",
+        "name": "Al Bouhaira",
+        "place": "suburb"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.6407752,
+          34.2383026
+        ]
+      },
+      "id": "node/12873428952"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12903840767",
+        "name": "Les Jardins de Hellala",
+        "place": "suburb"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.6419097,
+          34.2252109
+        ]
+      },
+      "id": "node/12903840767"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/kasbat_el_mehdia",
+        "name": "Kasbat El Mehdia",
+        "place": "historical_site"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.6477771,
+          34.2564105
+        ]
+      },
+      "id": "node/kasbat_el_mehdia"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/mehdia",
+        "name": "Mehdia",
+        "place": "village"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.6720598,
+          34.2564899
+        ]
+      },
+      "id": "node/mehdia"
+    }
+  ]
+}

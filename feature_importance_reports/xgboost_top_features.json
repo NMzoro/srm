@@ -1,0 +1,82 @@
+[
+    {
+        "feature": 6,
+        "importance": 0.999160647392273
+    },
+    {
+        "feature": 102,
+        "importance": 2.4473323719576e-05
+    },
+    {
+        "feature": 132,
+        "importance": 2.0365387172205374e-05
+    },
+    {
+        "feature": 123,
+        "importance": 1.759677797963377e-05
+    },
+    {
+        "feature": 191,
+        "importance": 1.75787863554433e-05
+    },
+    {
+        "feature": 141,
+        "importance": 1.7476389984949492e-05
+    },
+    {
+        "feature": 93,
+        "importance": 1.7022108295350336e-05
+    },
+    {
+        "feature": 62,
+        "importance": 1.6460917322547175e-05
+    },
+    {
+        "feature": 157,
+        "importance": 1.6098745618364774e-05
+    },
+    {
+        "feature": 182,
+        "importance": 1.3616342585009988e-05
+    },
+    {
+        "feature": 21,
+        "importance": 1.335039905825397e-05
+    },
+    {
+        "feature": 20,
+        "importance": 1.2775218237948138e-05
+    },
+    {
+        "feature": 23,
+        "importance": 1.2537487236841116e-05
+    },
+    {
+        "feature": 36,
+        "importance": 1.1263895430602133e-05
+    },
+    {
+        "feature": 0,
+        "importance": 1.0912463949352968e-05
+    },
+    {
+        "feature": 71,
+        "importance": 1.0752592061180621e-05
+    },
+    {
+        "feature": 22,
+        "importance": 9.275987395085394e-06
+    },
+    {
+        "feature": 61,
+        "importance": 7.643418939551339e-06
+    },
+    {
+        "feature": 149,
+        "importance": 7.62279751143069e-06
+    },
+    {
+        "feature": 199,
+        "importance": 7.474357516912278e-06
+    }
+]

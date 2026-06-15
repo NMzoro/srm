@@ -1,0 +1,82 @@
+[
+    {
+        "feature": 6,
+        "importance": 0.5766638784873849
+    },
+    {
+        "feature": 4,
+        "importance": 0.16969083252834052
+    },
+    {
+        "feature": 3,
+        "importance": 0.09797555960332156
+    },
+    {
+        "feature": 23,
+        "importance": 0.07149768244198529
+    },
+    {
+        "feature": 20,
+        "importance": 0.05621186432865843
+    },
+    {
+        "feature": 22,
+        "importance": 0.015580623303697532
+    },
+    {
+        "feature": 21,
+        "importance": 0.006777240674268664
+    },
+    {
+        "feature": 18,
+        "importance": 0.00194608669980719
+    },
+    {
+        "feature": 220,
+        "importance": 0.0004806538856393008
+    },
+    {
+        "feature": 7,
+        "importance": 0.00045732272757282075
+    },
+    {
+        "feature": 219,
+        "importance": 0.0004513965143953994
+    },
+    {
+        "feature": 16,
+        "importance": 0.0003710165813243756
+    },
+    {
+        "feature": 10,
+        "importance": 0.00029813310549619426
+    },
+    {
+        "feature": 14,
+        "importance": 0.00020826965997809645
+    },
+    {
+        "feature": 13,
+        "importance": 0.00018037268117898481
+    },
+    {
+        "feature": 12,
+        "importance": 0.0001780619938331401
+    },
+    {
+        "feature": 15,
+        "importance": 0.00014194207898407242
+    },
+    {
+        "feature": 17,
+        "importance": 0.0001418188296803595
+    },
+    {
+        "feature": 221,
+        "importance": 0.00013477753055253635
+    },
+    {
+        "feature": 218,
+        "importance": 0.00013129291121217695
+    }
+]

@@ -1,0 +1,92 @@
+[
+    {
+        "title": "Nouvel An",
+        "date": "1 janv.",
+        "etat": "Civil",
+        "days": "1 jour"
+    },
+    {
+        "title": "Manifeste de l'Indépendance",
+        "date": "11 janv.",
+        "etat": "Civil",
+        "days": "1 jour"
+    },
+    {
+        "title": "Nouvel An Amazigh",
+        "date": "14 janv.",
+        "etat": "Civil",
+        "days": "1 jour"
+    },
+    {
+        "title": "Aïd Al-Fitr",
+        "date": "20 mars",
+        "etat": "Religieux",
+        "days": "2 jours"
+    },
+    {
+        "title": "Fête du Travail",
+        "date": "1 mai",
+        "etat": "Civil",
+        "days": "1 jour"
+    },
+    {
+        "title": "Aïd Al-Adha",
+        "date": "27 mai",
+        "etat": "Religieux",
+        "days": "2 jours"
+    },
+    {
+        "title": "Nouvel An Hégirien",
+        "date": "16 juin",
+        "etat": "Religieux",
+        "days": "1 jour"
+    },
+    {
+        "title": "Fête du Trône",
+        "date": "30 juil.",
+        "etat": "Civil",
+        "days": "1 jour"
+    },
+    {
+        "title": "Journée de Oued Ed-Dahab",
+        "date": "14 août",
+        "etat": "Civil",
+        "days": "1 jour"
+    },
+    {
+        "title": "Révolution du Roi et du Peuple",
+        "date": "20 août",
+        "etat": "Civil",
+        "days": "1 jour"
+    },
+    {
+        "title": "Fête de la Jeunesse",
+        "date": "21 août",
+        "etat": "Civil",
+        "days": "1 jour"
+    },
+    {
+        "title": "Mawlid An-Nabawi",
+        "date": "25 août",
+        "etat": "Religieux",
+        "days": "1 jour"
+    },
+    {
+        "title": "Fête de l’Unité",
+        "date": "31 oct.",
+        "etat": "Civil",
+        "days": "1 jour"
+    },
+    {
+        "title": "Marche Verte",
+        "date": "6 nov.",
+        "etat": "Civil",
+        "days": "1 jour"
+    },
+    {
+        "title": "Fête de l'Indépendance",
+        "date": "18 nov.",
+        "etat": "Civil",
+        "days": "1 jour"
+    }
+]
